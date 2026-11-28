@@ -12,7 +12,7 @@
 /* N & Z Laundry v2, "mature" (Nov 28 2026, user: "make it look a little more mature"). See brief.md.
    Crisp hotel-laundry feel: navy + white, orange only as an accent, Geist type, real photos of their pressed garments,
    thin numbered timeline, quiet quote cards, flat buttons. The only machine reference = a small porthole badge. */
-:root { --navy: #0f1f3d; --navy-2: #1a2f57; --orange: #e8611a; --paper: #f5f6f8; --line: #e3e6ec; --ink: #0f1f3d; --mute: #5c6577; --sans: "Geist", system-ui, sans-serif; }
+:root { --navy: #1f3d70; --navy-2: #2a4f8c; --blue: #345492; --blue-d: #22396a; --orange: #d9441e; --paper: #f5f6f8; --line: #e3e6ec; --ink: #0f1f3d; --mute: #5c6577; --sans: "Geist", system-ui, sans-serif; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); font: 400 17px/1.65 var(--sans); background-color: #fff; overflow-x: clip;
@@ -102,6 +102,26 @@ form.card .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .foot { border-top: 1px solid var(--line); padding: 26px 0; font-size: 14px; color: var(--mute); }
 .foot .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 
+
+/* v3: their own orange + blue back as the main colours (sign #cf3b1c, awning #345492), layout stays calm */
+.top { background: var(--blue); border-bottom: 0; } .top .logo, .top a.call { color: #fff; } .logo small { color: #c9d6ee; } .logo span { color: #ff9a6b; }
+.hero { background: var(--blue); color: #fff; background-image: radial-gradient(ellipse at 85% 30%, rgba(217,68,30,.35), transparent 50%), repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 4px); }
+.hero .eyebrow { color: #c9d6ee; } .hero h1 { color: #fff; } .hero h1 span { color: #ff8a57; }
+.said { color: #c9d6ee; border-left-color: rgba(255,255,255,.3); } .lead { color: #e6ecf7; }
+.hero .btn { background: var(--orange); } .hero .btn:hover { background: #bf3a17; }
+.hero .btn.line { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.8); }
+.proof { border-top-color: rgba(255,255,255,.2); } .proof div span { color: #c9d6ee; } .proof .stars { color: #ffb08a; }
+.frame img { box-shadow: 0 0 0 8px rgba(255,255,255,.12), 0 40px 70px -40px rgba(0,0,0,.6); }
+.port span { color: var(--orange); }
+.process { background: var(--orange); color: #fff; background-image: repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 2px, transparent 2px 22px); }
+.process .eyebrow { color: #ffe1d4; } .process .eyebrow::before { background: #fff; }
+.steps { border-top-color: rgba(255,255,255,.45); } .step::before { background: #fff; } .step b, .step p { color: #ffe9df; }
+.eyebrow::before { background: var(--orange); }
+.reviews { background: var(--blue-d); } .q.big::before { color: #ff8a57; }
+.btn { background: var(--blue); } .btn:hover { background: var(--blue-d); }
+.btn.orange, form.card .btn { background: var(--orange); } 
+.tile::after { background: linear-gradient(180deg, transparent 45%, rgba(34,57,106,.85)); }
+.foot { background: var(--blue); color: #c9d6ee; border-top: 0; }
 @media (max-width: 900px) {
   .hero .wrap, .book .grid, .find .grid { grid-template-columns: 1fr; gap: 34px; } .frame img { height: 420px; } .port { left: 14px; bottom: -30px; width: 110px; height: 110px; }
   .steps { grid-template-columns: 1fr 1fr; row-gap: 26px; } .tiles { grid-template-columns: 1fr 1fr; grid-template-rows: 280px 200px; } .tile:first-child { grid-column: 1 / -1; grid-row: auto; }
